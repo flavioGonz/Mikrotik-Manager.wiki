@@ -4,7 +4,7 @@ Aplicación web desarrollada en **PHP + MySQL** con frontend en **LeafletJS + Ja
 
 ---
 <img width="627" height="443" alt="image" src="https://github.com/user-attachments/assets/3cf11c35-715f-475d-9ae8-4521bcf8c5cf" />
-<img width="1906" height="942" alt="image" src="https://github.com/user-attachments/assets/95de05ff-1e0b-4038-a902-31027c21fb43" />
+<img width="949" height="543" alt="image" src="https://github.com/user-attachments/assets/9de32895-366b-4e31-91c1-9807e1df4e4f" />
 
 ## 🚀 Visión General
 

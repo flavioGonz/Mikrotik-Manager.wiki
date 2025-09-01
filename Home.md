@@ -3,6 +3,7 @@
 Aplicación web desarrollada en **PHP + MySQL** con frontend en **LeafletJS + JavaScript** para la gestión y monitoreo de routers MikroTik vía  **REST API RouterOS** .
 
 ---
+<img width="1600" height="773" alt="image" src="https://github.com/user-attachments/assets/d3edb767-6352-4a4b-b058-f5f7b28be107" />
 
 ## 🚀 Visión General
 
